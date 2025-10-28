@@ -1,0 +1,530 @@
+@import './base.css';
+@import './editWriting.css';
+@import './header.css';
+@import './writingDetail.css';
+@import './application.css';
+@import url(//spoqa.github.io/spoqa-han-sans/css/SpoqaHanSansNeo.css);
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+@import url(//fonts.googleapis.com/earlyaccess/kopubbatang.css);
+
+@media screen and (min-width: 650px) {
+  #container {
+    margin: 0 8vw;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  #container {
+    margin: 0 2vw;
+  }
+}
+
+@-webkit-keyframes skeleton-gradient {
+  0% {
+      background-color: rgba(165, 165, 165, 0.1);
+  }
+
+  50% {
+      background-color: rgba(165, 165, 165, 0.3);
+  }
+
+  100% {
+      background-color: rgba(165, 165, 165, 0.1);
+  }
+}
+
+@keyframes skeleton-gradient {
+  0% {
+      background-color: rgba(165, 165, 165, 0.1);
+  }
+
+  50% {
+      background-color: rgba(165, 165, 165, 0.3);
+  }
+
+  100% {
+      background-color: rgba(165, 165, 165, 0.1);
+  }
+}
+
+@keyframes push-heart {
+  0% { scale: 100%; }
+  50% { scale: 90%; }
+  100% { scale: 100%; }
+}
+
+.letterpress {
+  font-family: 'RIDIBatang', 'KoPub Batang', 'serif';
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+h1 {
+  font-family: 'Spoqa Han Sans Neo', 'Noto Sans KR', 'sans-serif';
+}
+h2 {
+  font-family: 'Spoqa Han Sans Neo', 'Noto Sans KR', 'sans-serif';
+}
+h3 {
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  box-sizing: border-box;
+
+  font-family: 'Spoqa Han Sans Neo', 'Noto Sans KR', 'sans-serif';
+  color: var(--cnsalit-black);
+
+  padding-top: 4rem;
+  margin-top: 0;
+  
+  height: calc(100vh - 4rem);
+
+  background-color: var(--cnsalit-white);
+}
+#app {
+  height: 100%;
+  padding-top: 0.01rem;
+}
+
+#checkbox-container {
+  border-radius: 0.2rem;
+  overflow: hidden;
+
+  -webkit-box-shadow: 2px 2px 18px -6px rgba(0,0,0,0.3); 
+  box-shadow: 2px 2px 18px -6px rgba(0,0,0,0.3);
+}
+.checkbox {
+  border: none;
+  border-bottom: 2px solid var(--cnsalit-beige);
+
+  padding: 1rem;
+
+  transition: 200ms;
+}
+.checkbox:hover {
+  background-color: var(--cnsalit-lightbeige);
+  opacity: 0.7;
+}
+textarea {
+  background-color: var(--cnsalit-white);
+
+  outline: none;
+  border: none;
+  border-radius: 0;
+  border-bottom: solid 1px var(--cnsalit-black);
+
+  height: calc(18px + 1rem);
+  width: 100%;
+  box-sizing: border-box;
+  resize: none;
+  padding: 0.5rem;
+
+  font-family: 'RIDIBatang', 'KoPub Batang', 'serif';
+  font-size: 1rem;
+
+  overflow: hidden;
+
+  /* margin-bottom: 2px; */
+  transition-property: border-width, border-color, margin-bottom;
+  transition-duration: 200ms;
+}
+textarea:focus {
+  border-width: 0 0 3px 0;
+  border-color: var(--cnsalit-beige);
+  margin-bottom: 0;
+}
+
+
+.fill-width {
+  width: 100%;
+}
+button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  font-family: 'RIDIBatang', 'KoPub Batang', 'serif';
+  font-size: large;
+  text-decoration: none !important;
+  
+  border: solid 1px var(--cnsalit-black);
+  border-radius: 0.5rem;
+
+  padding: 1rem;
+
+  box-sizing: border-box;
+  width: auto;
+  
+  background-color: var(--cnsalit-white);
+  color: var(--cnsalit-black);
+
+
+  -webkit-user-select:none;
+  -moz-user-select:none;
+  -ms-user-select:none;
+  user-select:none;
+}
+button:hover {
+  background-color: var(--cnsalit-lightbeige);
+}
+
+.hide {
+  display: none;
+}
+
+.danger-button {
+  background-color: var(--cnsalit-red);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.normalize-a {
+  text-decoration: none;
+  cursor: pointer;
+
+  color: var(--cnsalit-black);
+  transition: 100ms;
+}
+.normalize-a:hover {
+  color: var(--cnsalit-beige);
+}
+
+.href {
+  color: var(--cnsalit-beige);
+  cursor: pointer;
+  text-decoration: none;
+}
+.href:hover {
+  text-decoration: underline;
+}
+
+a {
+  text-decoration: none;
+  color: var(--cnsalit-beige);
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+#center-container {
+  display: flex;
+
+  flex-direction: column;
+  justify-content: center;
+
+  height: calc(100vh - 8rem);
+}
+#responsive-box {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+
+  width: min(100%, 25rem)
+}
+#align-center {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  width: 100%
+}
+
+#dayCount {
+  font-size: 2rem;
+}
+
+#button-accent {
+  background-color: var(--cnsalit-black);
+  color: var(--cnsalit-white);
+  border: none;
+
+  opacity: 1;
+}
+#button-accent:hover {
+  opacity: 0.8;
+}
+
+#button-survey {
+  background-color: var(--cnsalit-beige)	;
+  color: var(--cnsalit-white);
+
+  opacity: 1;
+}
+#button-survey:hover {
+  opacity: 0.8;
+}
+
+#title {
+  font-size: 2rem;
+  font-weight: bold;
+
+  margin: 0;
+}
+
+
+
+.login-with-google-btn {
+  cursor: pointer;
+
+  padding: 12px 16px 12px 42px;
+  border: none;
+  border-radius: 3px;
+  box-shadow: 0 -1px 0 rgba(0, 0, 0, .04), 0 1px 1px rgba(0, 0, 0, .25);
+
+  height: auto;
+  width: 100%;
+  
+  color: #757575;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,"Fira Sans","Droid Sans","Helvetica Neue",sans-serif;
+  
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTcuNiA5LjJsLS4xLTEuOEg5djMuNGg0LjhDMTMuNiAxMiAxMyAxMyAxMiAxMy42djIuMmgzYTguOCA4LjggMCAwIDAgMi42LTYuNnoiIGZpbGw9IiM0Mjg1RjQiIGZpbGwtcnVsZT0ibm9uemVybyIvPjxwYXRoIGQ9Ik05IDE4YzIuNCAwIDQuNS0uOCA2LTIuMmwtMy0yLjJhNS40IDUuNCAwIDAgMS04LTIuOUgxVjEzYTkgOSAwIDAgMCA4IDV6IiBmaWxsPSIjMzRBODUzIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48cGF0aCBkPSJNNCAxMC43YTUuNCA1LjQgMCAwIDEgMC0zLjRWNUgxYTkgOSAwIDAgMCAwIDhsMy0yLjN6IiBmaWxsPSIjRkJCQzA1IiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48cGF0aCBkPSJNOSAzLjZjMS4zIDAgMi41LjQgMy40IDEuM0wxNSAyLjNBOSA5IDAgMCAwIDEgNWwzIDIuNGE1LjQgNS40IDAgMCAxIDUtMy43eiIgZmlsbD0iI0VBNDMzNSIgZmlsbC1ydWxlPSJub256ZXJvIi8+PHBhdGggZD0iTTAgMGgxOHYxOEgweiIvPjwvZz48L3N2Zz4=);
+  background-color: white;
+  background-repeat: no-repeat;
+  background-position: 12px 11px;
+}
+.login-with-email-btn {
+  cursor: pointer;
+
+  padding: 12px 12px 12px 31px;
+  border: none;
+  border-radius: 3px;
+  box-shadow: 0 -1px 0 rgba(0, 0, 0, .04), 0 1px 1px rgba(0, 0, 0, .25);
+
+  height: auto;
+  width: 100%;
+  
+  color: var(--cnsalit-black);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,"Fira Sans","Droid Sans","Helvetica Neue",sans-serif;
+  
+  background-color: var(--cnsalit-lightbeige);
+  background-repeat: no-repeat;
+  background-position: 12px 11px;
+}
+
+.round-box {
+  box-sizing: border-box;
+  border-radius: 0.5rem;
+
+  background-color: var(--cnsalit-lightbeige);
+
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.content-container {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+.content-box {
+  display: flex;
+
+  white-space: pre-wrap;
+  flex-grow: 1;
+}
+
+.comment-content {
+  line-height: 1.35;
+  width: 100px;
+  flex-grow: 1;
+
+  overflow: hidden;
+}
+
+.comment-settings {
+  display: flex;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+
+  align-items: center;
+}
+
+.comment-detail-button::before {
+  color: var(--cnsalit-beige);
+  content: "자세히 보기";
+
+  -webkit-user-select:none;
+  -moz-user-select:none;
+  -ms-user-select:none;
+  user-select:none
+}
+.comment-detail-button:hover {
+  color: var(--cnsalit-beige);
+  cursor: pointer;
+  text-decoration: underline;
+}
+.comment-shortly::before {
+  content: "간단히";
+
+  -webkit-user-select:none;
+  -moz-user-select:none;
+  -ms-user-select:none;
+  user-select:none
+}
+
+.skeleton-box {
+  display: inline-block;
+  position: relative;
+  vertical-align: middle;
+  overflow: hidden;
+  background-color: #DDDBDD;
+  border-radius: 5px;
+
+  width: 100%;
+
+  cursor: default;
+
+  background-image: none;
+  color: transparent;
+
+  -webkit-animation: skeleton-gradient 1.8s infinite ease-in-out;
+  animation: skeleton-gradient 1.8s infinite ease-in-out;
+}
+
+#heart-container {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 3rem;
+}
+#heart-button {
+  padding: 0.3rem;
+  margin-top: 0.5rem;
+
+  width: min(100%, 8rem);
+  height: 2.8rem;
+}
+#heart {
+  animation-name: push-heart;
+  animation-duration: 0.2s;
+  animation-timing-function: cubic-bezier(0,.57,.38,.8);
+
+  font-size: 1.7rem;
+}
+
+.tooltip-container {
+  position: relative;
+  display: inline-block;
+
+  padding-left: 8px;
+}
+.tooltip-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+
+  height: 2rem;
+  /* background-color: var(--cnsalit-beige); */
+  background-color: var(--cnsalit-white);
+  border: 1px solid var(--cnsalit-black);
+  color: var(--cnsalit-black);
+  border-radius: 0.5rem;
+  top: 0.95rem;
+  padding: 5px;
+  position: absolute;
+  z-index: 1;
+}
+.tooltip-text::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  margin-top: -5px; /* 화살표의 세로 중앙 정렬을 위해 조정 */
+  border-width: 5px;
+  border-style: solid;
+  border-color: transparent var(--cnsalit-black) transparent transparent;
+}
+
+#signout{
+  color: var(--cnsalit-black);
+  cursor: pointer;
+
+  opacity: 0.8;
+  transition-property: opacity;
+  transition-duration: 200ms;
+}
+#signout:hover {
+opacity: 1;
+}
+
+h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+p {
+  margin-top: 0.3rem;
+  margin-bottom: 0.3rem;
+  min-height: 0.9rem;
+}
+blockquote {
+  font-size: small;
+  font-style: italic;
+}
+
+/* 팝업 */
+.title {
+  color: var(--cnsalit-beige);
+}
+.wrapper {
+  background-color: var(--cnsalit-white);
+  border-radius: .5rem;
+}
+.content {
+  padding: 1rem;
+}
+.actions {
+  display: flex;
+  justify-content: center;
+}
+.actions-button {
+  flex-grow: 1;
+
+  font-size: medium;
+  height: 3rem;
+
+  margin-top: 0;
+}
+
+.artwork {
+  margin: 1rem;
+  width: 70%;
+}
+
+/* 토스트 */
+.Vue-Toastification__close-button {
+  height: auto;
+  padding: 0;
+  margin: 0;
+}
+
+/* Google Material Symbols */
+.material-symbols-outlined {
+  font-size: inherit;
+
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 500,
+  'GRAD' 0,
+  'opsz' 40
+}
+.material-symbols-only-outline {
+  font-variation-settings:
+  'FILL' 0
+}

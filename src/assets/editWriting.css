@@ -1,0 +1,62 @@
+@media screen and (max-width: 650px) {
+    .ce-block__content {
+      max-width: 100% !important;
+    }
+  
+    .ce-toolbar__content {
+      max-width: 100% !important;
+    }
+}
+
+:root {
+    --edit-writing-width: 650px;
+    --editorjs-width: 866px;
+}
+
+#edit-title-container {
+    width: 100%;
+
+    padding-left: 0;
+}
+#edit-title {
+    outline: none;
+
+    font-size: 2rem;
+    font-weight: bold;
+  
+    width: 100%;
+
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.codex-editor {
+    font-family: 'RIDIBatang', 'KoPub Batang', 'serif';
+}
+
+#editorjs-container {
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+}
+#editorjs {
+    display: block;
+
+    width: var(--editorjs-width);
+}
+
+.ce-block__content {
+    max-width: var(--edit-writing-width) !important;
+}
+.ce-header {
+    font-weight: normal;
+}
+
+.cdx-block {
+    max-width: 100% !important;
+}
+.cdx-quote__text {
+    font-size: small;
+    font-style: oblique;
+}

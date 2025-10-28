@@ -1,0 +1,10 @@
+{
+    "dev": true,
+    "writingKind": { "P": "산문", "V": "운문" },
+    "writingsPerApplication": { "P": 1, "V": 2 },
+    "randomAdjective": [ "달보드레한", "보동보동한", "매실한", "하르르한", "엄청난", "줄기찬", "보람찬", "뽀얀" ],
+    "hangulNumber": ["영", "첫", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉", "열"],
+    "autoSaveAfter": 1500,
+    "maxCharacterCount": 20000,
+    "minCharacterCount": 6000
+}

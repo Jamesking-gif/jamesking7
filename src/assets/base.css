@@ -1,0 +1,133 @@
+@font-face {
+  font-family: 'RIDIBatang';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/RIDIBatang.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --cnsalit-black: #151717;
+  --cnsalit-white: #f7f6f2;
+  --cnsalit-beige: #928970;
+  --cnsalit-lightbeige: #ddd7c7;
+  --cnsalit-lightgrey: #acb6ac;
+  --cnsalit-yellow: #e0de4c;
+  --cnsalit-red: #ff564e;
+
+  --g-dialog-content-border-radius: .5rem;
+  --g-dialog-transition-duration: 190ms;
+}
+
+html, body {
+  margin: 0;
+}
+b {
+  font-weight: 700
+}
+
+input {
+  font-size: 1.3rem;
+
+  width: 100%;
+  border: none;
+  outline: none;
+  background-color: var(--cnsalit-white);
+  overflow: visible;
+
+  padding: 0.4rem;
+  padding-left: 0;
+  width: calc(100% - 0.8rem);
+
+  transition-property: border-width, border-color, margin-bottom;
+  transition-duration: 200ms;
+  margin-bottom: 2px;
+  border-bottom: solid 1px var(--cnsalit-black);
+}
+input:focus {
+  border-width: 0 0 3px 0;
+  border-color: var(--cnsalit-beige);
+  margin-bottom: 0;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+select {
+  font-size: 0.9rem;
+
+  width: 100%;
+  border-style: solid;
+  border-color: var(--cnsalit-beige);
+
+  border-radius: 5px;
+}
+
+header {
+  width: 100vw;
+  height: 4rem;
+
+  background-color: var(--cnsalit-beige);
+  box-shadow: 0px 5px 25px 0px rgba(0, 0, 0, 0.15);
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  display: flex;
+  z-index: 9999;
+}
+#demoAlert {
+  width: 100vw;
+  height: 1.5rem;
+
+  font-size: 1rem;
+  letter-spacing: normal;
+
+  color: var(--cnsalit-black);
+  background-color: var(--cnsalit-yellow);
+
+  position: fixed;
+  text-align: center;
+
+  top: calc(100vh - 1.5rem);
+  left: 0;
+  right: 0;
+
+  z-index: 10000;
+}
+
+#logo {
+  height: 100%;
+  width: auto;
+}
+#demo-alert {
+  height: 100%;
+  width: auto;
+}
+
+.title {
+  font-weight : 700;
+  font-size: 2rem;
+
+  margin-bottom: 1rem;
+
+  color: var(--cnsalit-beige);
+}
+hr {
+  margin: 0;
+  border: 0;
+  /* height: 0.1rem; */
+  height: 1px;
+  background: var(--cnsalit-black);
+}
+
+.titleSub {
+  margin: 0;
+
+  font-weight: 300;
+  font-size: 1rem;
+}
