@@ -20,9 +20,16 @@ emit('updateNav', '계정')
 </script>
 
 <template>
-  <h1>
+  <h1 style="color: black; font-weight: 700; font-size: 1.8rem;">
     내가 만든 지원서<br />
-    <small style="font-size: 1rem; font-weight: normal">{{ title }}</small>
+    <small style="font-size: 1rem; font-weight: normal">
+  <span style="color: red; font-weight: bold; font-size: 1.2rem;">
+    {{ myApplications.filter(app => app.isApplied).length }}
+  </span>
+  개의 지원서가 제출되어 있습니다
+</small>
+
+
   </h1>
   <template v-if="myApplications.length">
     <template v-for="application in myApplications" :key="application.id">
